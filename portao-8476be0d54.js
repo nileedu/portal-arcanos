@@ -1,5 +1,5 @@
 // Abre o pacote cifrado (AES-GCM) com a chave derivada da senha. A senha nunca fica guardada, so a chave, neste aparelho.
-const SAL = 'qERm4ZyF1CgEuKiYKwtu+w==', VOLTAS = 600000, PACOTE = './pacote-e40dd38beb.bin', K = 'arcanos.portao.v1';
+const SAL = 'qERm4ZyF1CgEuKiYKwtu+w==', VOLTAS = 600000, PACOTE = './pacote-a7adc00ebf.bin', K = 'arcanos.portao.v1';
 const $ = s => document.querySelector(s), portao = $('#portao'), campo = $('#senha'), aviso = $('#portao [role=alert]'), botao = $('#portao button');
 const deB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), paraB64 = b => btoa(String.fromCharCode(...b));
 const limpar = s => s.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g, '');
