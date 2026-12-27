@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#120b20">
+<link rel="icon" href="./icone.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icone-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Arcanos">
+<title>Entre Céus e Arcanos</title>
+<style>
+@font-face { font-family: Fell; src: url(./assets/im-fell-dw-pica-latin-400-normal-_SmyYkuH.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Fell; font-style: italic; src: url(./assets/im-fell-dw-pica-latin-400-italic-DK2J8txi.woff2) format('woff2'); font-display: swap; }
+html { background: #100a1d; }
+body { margin: 0; }
+#portao { min-height: 100dvh; box-sizing: border-box; padding: 2rem 1.4rem; display: grid; place-content: center; justify-items: center; text-align: center; color: #efe6d2; background: radial-gradient(circle at 50% 30%, #2a1a4a, #100a1d 65%); font: 1.15rem/1.5 Fell, Georgia, serif; }
+#portao[hidden] { display: none; }
+#portao img { width: 6.5rem; height: 6.5rem; border-radius: 50%; }
+#portao h1 { font-size: clamp(2.3rem, 9vw, 3.6rem); font-weight: 400; line-height: 1.02; margin: 1.4rem 0 .5rem; }
+#portao h1 em { color: #f3d68f; }
+#portao p { margin: 0 0 1.8rem; max-width: 24rem; }
+#portao form { display: grid; gap: 1rem; width: min(21rem, 100%); }
+#portao label { display: grid; gap: .4rem; text-align: left; }
+#portao input { font: inherit; font-size: 1.25rem; color: inherit; background: #0b0716; border: 1px solid #8d7449; padding: .7rem .8rem; width: 100%; box-sizing: border-box; border-radius: 2px; }
+#portao button { font: inherit; font-size: 1.25rem; color: #1a1026; background: #d8ae5e; border: 0; padding: .75rem 1rem; border-radius: 2px; cursor: pointer; }
+#portao button:disabled { opacity: .65; cursor: wait; }
+#portao :focus-visible { outline: 2px solid #f3d68f; outline-offset: 3px; }
+#portao [role=alert] { min-height: 1.5em; margin: 0; color: #ffb9a3; }
+</style>
+</head>
+<body>
+<main id="portao" hidden>
+<img src="./icone.svg" alt="">
+<h1>Entre Céus <em>e Arcanos</em></h1>
+<p>Este portal está em teste. Digite a senha que você recebeu.</p>
+<form><label for="senha">Senha<input id="senha" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required></label>
+<button>Entrar</button><p role="alert"></p></form>
+</main>
+<noscript>Ative o JavaScript para abrir o portal.</noscript>
+<div id="raiz"></div>
+<script type="module" src="./portao-0f3df928c2.js"></script>
+</body>
+</html>
